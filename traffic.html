@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Traffic Signal</title>
+</head>
+<body>
+
+<script>
+let color = prompt("Enter traffic signal color (red, yellow, green):");
+
+// input ko lowercase banaya taake case issue na ho
+color = color.toLowerCase();
+
+switch(color){
+    case "red":
+        document.write("STOP ✋");
+        break;
+
+    case "yellow":
+        document.write("READY ⚠️");
+        break;
+
+    case "green":
+        document.write("GO ✅");
+        break;
+
+    default:
+        document.write("Invalid traffic signal color");
+}
+</script>
+
+</body>
+</html>

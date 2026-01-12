@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu Based Program</title>
+</head>
+<body>
+
+<script>
+document.write("MENU <br>");
+document.write("1. Addition <br>");
+document.write("2. Subtraction <br>");
+document.write("3. Multiplication <br>");
+document.write("4. Division <br><br>");
+
+let choice = Number(prompt("Enter your choice (1-4):"));
+
+let num1, num2;
+
+switch(choice){
+    case 1:
+        num1 = Number(prompt("Enter first number:"));
+        num2 = Number(prompt("Enter second number:"));
+        document.write("Addition = " + (num1 + num2));
+        break;
+
+    case 2:
+        num1 = Number(prompt("Enter first number:"));
+        num2 = Number(prompt("Enter second number:"));
+        document.write("Subtraction = " + (num1 - num2));
+        break;
+
+    case 3:
+        num1 = Number(prompt("Enter first number:"));
+        num2 = Number(prompt("Enter second number:"));
+        document.write("Multiplication = " + (num1 * num2));
+        break;
+
+    case 4:
+        num1 = Number(prompt("Enter first number:"));
+        num2 = Number(prompt("Enter second number:"));
+        if(num2 === 0){
+            document.write("Division by zero not allowed");
+        } else {
+            document.write("Division = " + (num1 / num2));
+        }
+        break;
+
+    default:
+        document.write("Invalid choice");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ATM Program</title>
+</head>
+<body>
+
+<script>
+let balance = 50000;
+
+document.write("ATM MENU <br>");
+document.write("1. Check Balance <br>");
+document.write("2. Withdraw Money <br>");
+document.write("3. Deposit Money <br>");
+document.write("4. Exit <br><br>");
+
+let choice = Number(prompt("Enter your choice (1-4):"));
+
+switch(choice){
+    case 1:
+        document.write("Your Balance is: Rs " + balance);
+        break;
+
+    case 2:
+        let withdraw = Number(prompt("Enter withdraw amount:"));
+        if(withdraw > balance){
+            document.write("Insufficient balance");
+        } else {
+            balance = balance - withdraw;
+            document.write("Please collect your cash <br>");
+            document.write("Remaining Balance: Rs " + balance);
+        }
+        break;
+
+    case 3:
+        let deposit = Number(prompt("Enter deposit amount:"));
+        balance = balance + deposit;
+        document.write("Amount deposited successfully <br>");
+        document.write("Updated Balance: Rs " + balance);
+        break;
+
+    case 4:
+        document.write("Thank you for using ATM");
+        break;
+
+    default:
+        document.write("Invalid option selected");
+}
+</script>
+
+</body>
+</html>

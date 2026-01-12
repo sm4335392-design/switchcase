@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+</head>
+<body>
+
+<script>
+let num1 = Number(prompt("Enter first number:"));
+let num2 = Number(prompt("Enter second number:"));
+let operator = prompt("Enter operator (+, -, *, /):");
+
+switch(operator){
+    case "+":
+        document.write("Result: " + (num1 + num2));
+        break;
+
+    case "-":
+        document.write("Result: " + (num1 - num2));
+        break;
+
+    case "*":
+        document.write("Result: " + (num1 * num2));
+        break;
+
+    case "/":
+        if(num2 === 0){
+            document.write("Division by zero not allowed");
+        } else {
+            document.write("Result: " + (num1 / num2));
+        }
+        break;
+
+    default:
+        document.write("Invalid operator");
+}
+</script>
+
+</body>
+</html>

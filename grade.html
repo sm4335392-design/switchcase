@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <script>
+let grade = prompt("Enter your grade");
+
+if (grade === null || grade.trim() === "") {
+  alert("Please enter your grade");
+} else {
+  switch (grade.trim().toUpperCase()) {
+    case "A":
+      alert("Excellent");
+      break;
+
+    case "B":
+      alert("Good");
+      break;
+
+    case "C":
+      alert("Average");
+      break;
+
+    default:
+      document.write("Invalid grade");
+  }
+}
+</script> -->
+<script>
+let grade = prompt("Enter your grade (CAPITAL letter only)");
+
+if (grade === null || grade === "") {
+  alert("Please enter your grade");
+} else {
+  switch (grade) {
+    case "A":
+      alert("Excellent");
+      break;
+
+    case "B":
+      alert("Good");
+      break;
+
+    case "C":
+      alert("Average");
+      break;
+
+    default:
+      alert("Only CAPITAL letters allowed (A, B, C)");
+  }
+}
+</script>
+
+
+    
+</body>
+</html>

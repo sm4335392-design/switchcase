@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weekday Program</title>
+</head>
+<body>
+
+<script>
+let day = prompt("Enter a weekday (Monday to Sunday):");
+
+// lowercase taake case issue na ho
+day = day.toLowerCase();
+
+switch(day){
+    case "monday":
+        document.write("Today is Monday 😐");
+        break;
+
+    case "tuesday":
+        document.write("Today is Tuesday 🙂");
+        break;
+
+    case "wednesday":
+        document.write("Today is Wednesday 😊");
+        break;
+
+    case "thursday":
+        document.write("Today is Thursday 😄");
+        break;
+
+    case "friday":
+        document.write("Today is Friday 🎉");
+        break;
+
+    case "saturday":
+        document.write("Today is Saturday 😎");
+        break;
+
+    case "sunday":
+        document.write("Today is Sunday 🛌");
+        break;
+
+    default:
+        document.write("Invalid weekday name");
+}
+</script>
+
+</body>
+</html>
